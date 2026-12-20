@@ -138,6 +138,7 @@ impl PromotionStore {
     }
 }
 
+#[allow(clippy::too_many_arguments)]
 pub fn verify_canonical_receipt(
     run_id: &str,
     receipt_digest: &str,
