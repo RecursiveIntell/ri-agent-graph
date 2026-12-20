@@ -243,6 +243,7 @@ impl RunManager {
         Ok(run_id)
     }
 
+    #[allow(clippy::too_many_arguments)]
     pub fn allocate_resumed(
         &self,
         run_id: &str,
@@ -392,6 +393,7 @@ impl RunManager {
         )
     }
 
+    #[allow(clippy::too_many_arguments)]
     pub fn execute_with_store_options(
         &self,
         run_id: &str,

@@ -59,6 +59,19 @@ pub mod stream;
 
 pub mod checkpoint;
 
+// Capabilities merged from the monorepo engine (D1, operator-approved 2026-12-20).
+pub mod acceleration_qualification;
+pub mod applicability;
+pub mod consumer_bridge;
+pub mod evidence_actions;
+pub mod evidence_join;
+pub mod forge_experiment;
+pub mod lifecycle;
+pub mod maintained_audit;
+pub mod operator_projection;
+pub mod recipe_optimizer;
+pub mod remote_work;
+
 pub use error::{AgentGraphError, CheckpointStoreOperation, Result};
 pub use graph::{AgentGraph, END, START};
 pub use receipt::{ExecutionOutcome, GraphExecutionReceiptV1, StepExecutionReceiptV1};
