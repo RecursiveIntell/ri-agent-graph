@@ -2,7 +2,7 @@
 name = "ri-agent-graph"
 version = "0.3.0"
 edition = "2021"
-description = "Run 9 agents at once — graph-based agent orchestration for Rust with parallel fan-out (up to 16 nodes), fan-in joins, checkpointing, interrupt/resume, and event streaming"
+description = "Graph-based agent orchestration for Rust with configurable parallel fan-out, fan-in joins, checkpointing, interrupt/resume, and event streaming"
 license = "MIT"
 readme = "README.md"
 repository = "https://github.com/RecursiveIntell/ri-agent-graph"

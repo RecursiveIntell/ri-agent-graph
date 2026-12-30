@@ -7,7 +7,7 @@ The engine coordinates caller-supplied nodes and payloads. The separate MCP adap
 ![Architecture](assets/architecture.svg)
 
 
-> **Upgrading from 0.2.x:** 0.3.0 uses `rusqlite` 0.41. A failed checkpoint save through a `CheckpointSaver` now fails the run instead of being ignored, and join validation rejects malformed `evidence`, `checks` and identity values that earlier releases accepted.
+> **Upgrading from 0.2.x:** 0.3.0 is a new release line because it changes runtime behaviour as well as dependencies. It uses `rusqlite` 0.41. A failed checkpoint save through a `CheckpointSaver` now fails the run instead of being ignored, and join validation rejects malformed `evidence`, `checks` and identity values that earlier releases accepted.
 
 ## Quick start
 
