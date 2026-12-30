@@ -125,7 +125,7 @@ Scale from 1 to 16 parallel branches. Join modes: `collect_array`, `merge_object
 
 | Crate | Version | Role |
 |-------|---------|------|
-| `ri-agent-graph` | local 0.2.4 | Core engine |
+| `ri-agent-graph` | local 0.3.0 | Core engine |
 | `agent-graph-mcp` | local 0.2.3 | MCP protocol server |
 | `stack-ids` | v0.1.3 | Trace/identity primitives |
 | `llm-pipeline` | dependency 0.2 | Reusable LLM node payloads |

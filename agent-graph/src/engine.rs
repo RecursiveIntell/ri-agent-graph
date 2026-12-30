@@ -412,7 +412,11 @@ impl<'a> GraphExecutor<'a> {
                                     step_number,
                                     active_nodes: current_superstep.clone(),
                                 };
-                                let _ = checkpointer.save(&cp).await;
+                                checkpointer.save(&cp).await.map_err(|error| {
+                                    AgentGraphError::CheckpointError(format!(
+                                        "legacy checkpoint save failed: {error}"
+                                    ))
+                                })?;
                             }
                         }
 
@@ -564,7 +568,11 @@ impl<'a> GraphExecutor<'a> {
                                     step_number,
                                     active_nodes: next_nodes.clone(),
                                 };
-                                let _ = checkpointer.save(&cp).await;
+                                checkpointer.save(&cp).await.map_err(|error| {
+                                    AgentGraphError::CheckpointError(format!(
+                                        "legacy checkpoint save failed: {error}"
+                                    ))
+                                })?;
                             }
                         }
 
@@ -602,7 +610,11 @@ impl<'a> GraphExecutor<'a> {
                         step_number,
                         active_nodes: next_nodes.clone(),
                     };
-                    let _ = checkpointer.save(&cp).await;
+                    checkpointer.save(&cp).await.map_err(|error| {
+                        AgentGraphError::CheckpointError(format!(
+                            "legacy checkpoint save failed: {error}"
+                        ))
+                    })?;
                 }
             }
 
